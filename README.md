@@ -112,7 +112,7 @@ flowchart LR
     %% The productive path
     subgraph good[" "]
         direction TB
-        profile["Find Marla's Profile 👩‍💻"] --> connect["Let's Build Something 🤝"]
+        profile["Find Marla's Profile 👩🏻‍💻"] --> connect["Let's Build Something 🤝"]
         connect --> solution["SAP + Data + AI Solution 🧠"]
     end
 
@@ -120,7 +120,7 @@ flowchart LR
     subgraph bad[" "]
         direction TB
         ignore["Ignore This Profile 🙈"] --> manual["Keep Doing It Manually 🫠"]
-        manual --> logs["Debug Production Logs at 2 AM 😭"]
+        manual --> logs["run out of cloude token 😭"]
     end
 
     %% Entry
@@ -129,7 +129,7 @@ flowchart LR
 
     %% Outcomes
     good --> success["Production-Ready AI 🚀"]
-    bad --> regret["Back to Stack Overflow 🔍"]
+    bad --> regret["debug in Production 🥹"]
 
     %% LinkedIn
     click profile "https://www.linkedin.com/in/itsmarla/" "Connect with Marla on LinkedIn"
