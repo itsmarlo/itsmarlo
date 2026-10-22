@@ -119,7 +119,7 @@ flowchart LR
     %% The alternative path
     subgraph bad[" "]
         direction TB
-        ignore["Ignore This Profile 🙈"] --> manual["Vibe-Code the Whole ERP🫠"]
+        ignore["Ignore This Profile 🙈"] --> manual["Vibe-Code the Whole system 🫠"]
         manual --> logs["run out of token 😭"]
     end
 
