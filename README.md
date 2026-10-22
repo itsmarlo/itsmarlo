@@ -120,7 +120,7 @@ flowchart LR
     subgraph bad[" "]
         direction TB
         ignore["Ignore This Profile 🙈"] --> manual["Vibe-Code the Whole ERP🫠"]
-        manual --> logs["run out of cloude token 😭"]
+        manual --> logs["run out of token 😭"]
     end
 
     %% Entry
