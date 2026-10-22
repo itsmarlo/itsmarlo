@@ -129,7 +129,7 @@ flowchart LR
 
     %% Outcomes
     good --> success["Production-Ready AI 🚀"]
-    bad --> regret["debug in Production 🥹"]
+    bad --> regret["cry while debugging in Production 🥹"]
 
     %% LinkedIn
     click profile "https://www.linkedin.com/in/itsmarla/" "Connect with Marla on LinkedIn"
