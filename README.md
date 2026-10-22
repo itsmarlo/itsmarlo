@@ -120,11 +120,11 @@ flowchart LR
     subgraph bad[" "]
         direction TB
         ignore["Ignore This Profile 🙈"] --> manual["Vibe-Code the Whole system 🫠"]
-        manual --> logs["run out of token 😭"]
+        manual --> logs["runout of token 😭"]
     end
 
     %% Entry
-    problem["Enterprise Data or AI Problem? 💥"] --> good
+    problem[" Data or AI Problem? 💥"] --> good
     problem --> bad
 
     %% Outcomes
