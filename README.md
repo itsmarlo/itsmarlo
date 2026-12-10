@@ -5,20 +5,6 @@
 🎓 Master's degree in Data Science and Applied AI  
 🐶 My puppy Carlo is my favorite teammate  
 
-## 🚀 What I Work On
-
-🤖 Building AI and machine learning solutions across the SAP ecosystem, with a focus on **SAP BTP, SAP AI Core, Generative AI Hub, HANA ML, and ISLM**  
-
-📊 Designing data and analytics architectures with **SAP Datasphere, SAP Business Data Cloud, SAP HANA Cloud, and SAP Analytics Cloud**  
-
-🧠 Exploring **Generative AI, RAG, Agentic AI, Knowledge Graphs, Tabular Foundation Models, and Predictive AI** for enterprise use cases  
-
-⚙️ Building production-oriented AI applications with **Python, PyTorch, Hugging Face, FastAPI, LangChain, MCP, and vector databases**  
-
-🏗️ Working on scalable AI architectures, data pipelines, model integration, deployment, and enterprise AI enablement  
-
-🎤 Sharing practical experiences from SAP Data & AI projects through **technical blogs, conference talks, workshops, and community contributions**
-
 ---
 
 ## 🌐 Let's Connect
