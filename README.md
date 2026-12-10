@@ -1,9 +1,9 @@
 # Hi, I'm Marla 🌱
 
-👩🏻‍💻 SAP Data & AI/ML Engineer focused on building enterprise AI solutions  
+👩🏻‍💻 SAP AI Data Engineer   
 💛 Official SAP AI Mentor  
-🎓 Master's degree in Data Science and Applied AI  
-🐶 My puppy Carlo is my favorite teammate  
+🎓 Master's degree in Data Science and AI  
+🐶 My puppy Carlo is my teammate  
 
 ---
 
