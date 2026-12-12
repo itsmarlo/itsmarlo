@@ -3,7 +3,7 @@
 👩🏻‍💻 SAP AI Data Engineer   
 💛 Official SAP AI Mentor  
 🎓 Master's degree in Data Science and AI  
-🐶 My puppy Carlo is my teammate  
+🐶 My puppy Carlo is my co-pilot  
 
 ---
 
